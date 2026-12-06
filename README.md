@@ -2,7 +2,7 @@
 
 一个现代化的在线音乐播放器，支持多音源搜索、每日 Bing 壁纸、弹幕互动、AI 推荐等功能。
 
-> **在线地址：** https://zhuyao-opendeveloper.github.io/musicist/
+> **在线地址：** https://zenythos.github.io/musicist/
 
 ---
 
